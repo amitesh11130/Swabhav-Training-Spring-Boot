@@ -1,0 +1,50 @@
+# =========================================================================
+# Java Compiler Build Artifacts & Binaries
+# =========================================================================
+target/
+bin/
+build/
+*.class
+
+# Maven Release & Tracking Meta-files
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================================================================
+# IDE Settings (IntelliJ, Eclipse/STS, VS Code, NetBeans)
+# =========================================================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.metadata
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+*.launch
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+.vscode/
+
+# =========================================================================
+# OS Metadata & Logs
+# =========================================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.log
