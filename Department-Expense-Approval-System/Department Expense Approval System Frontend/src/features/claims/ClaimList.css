@@ -1,0 +1,64 @@
+.claim-list__filters {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.claim-list__clear {
+  height: 38px;
+}
+
+.claim-list__section {
+  border-left: 4px solid transparent;
+}
+
+.claim-list__section--pending {
+  border-left-color: #e0a800;
+  background: #fffdf6;
+}
+
+.claim-list__count {
+  display: inline-block;
+  margin-left: 8px;
+  background: #eceef3;
+  color: #555;
+  border-radius: 10px;
+  padding: 1px 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.claim-list__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.btn--sm {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.claim-list__decided-dash {
+  color: #aaa;
+}
+
+.claim-list__remark {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.claim-list__error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #b32424;
+}
+
+@media (max-width: 800px) {
+  .claim-list__filters {
+    grid-template-columns: 1fr 1fr;
+  }
+}

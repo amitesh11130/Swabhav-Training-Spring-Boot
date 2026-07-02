@@ -1,0 +1,19 @@
+.claim-form {
+  max-width: 520px;
+}
+
+.claim-form__title {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.claim-form__row {
+  margin-bottom: 14px;
+}
+
+.claim-form__row--split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}

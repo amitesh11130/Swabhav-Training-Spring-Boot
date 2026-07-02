@@ -1,0 +1,55 @@
+.summary-dashboard__filters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 14px;
+  align-items: end;
+}
+
+.summary-dashboard__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-card__label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #888;
+  font-weight: 600;
+}
+
+.summary-card__value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2430;
+}
+
+.summary-card__value--approved {
+  color: #1c7a3a;
+}
+
+.summary-card__value--pending {
+  color: #8a6500;
+}
+
+.summary-card__value--negative {
+  color: #b32424;
+}
+
+.summary-dashboard__error {
+  color: #b32424;
+}
+
+@media (max-width: 800px) {
+  .summary-dashboard__filters,
+  .summary-dashboard__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
